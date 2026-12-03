@@ -31,6 +31,6 @@ Quand une réalisation est prête à être montrée, elle peut rejoindre un port
 
 L’interface est en Angular et TypeScript. Le backend utilise Django et Django REST Framework, avec PostgreSQL. L’architecture reste celle d’un monolithe modulaire ; l’application web et les traitements de fond peuvent tourner dans des processus distincts.
 
-[Lire le wiki d’architecture](wiki/Home.md) : parcours et sessions versionnés, permissions, publication et stratégie de validation.
+[Lire le wiki d’architecture](https://github.com/john7440/refuge-lms-showcase/wiki) : parcours et sessions versionnés, permissions, publication et stratégie de validation.
 
 Les captures montrent l’interface réelle avec des données de démonstration. Elles ne donnent pas accès à une instance publique ni au code source.
