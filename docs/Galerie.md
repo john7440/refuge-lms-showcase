@@ -26,4 +26,14 @@ L’exploration publique permet de chercher des réalisations et de les parcouri
 
 ![Catalogue des projets publics avec recherche, filtres et cartes illustrées](../captures/06-projets.png)
 
+## Du travail privé à la fiche publique
+
+Deux vues du même projet de démonstration : le tableau sert à suivre le travail, la fiche présente le projet aux visiteurs.
+
+![Tableau privé Atlas des ateliers : colonnes À faire, En cours et Terminées](../captures/08-projet-kanban.png)
+
+![Fiche publique Atlas des ateliers : description et compétences, sans les tâches](../captures/09-projet-public.png)
+
+[Pourquoi ces deux vues restent séparées](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication#un-kanban-priv%C3%A9-une-pr%C3%A9sentation-publique)
+
 [Retour à la présentation](../README.md)
