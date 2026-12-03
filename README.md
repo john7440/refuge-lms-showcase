@@ -2,7 +2,7 @@
 
 Refuge LMS est une plateforme qui relie formation, progression et portfolio. On peut y monter un parcours personnel, suivre une formation en groupe, organiser des sessions pour un organisme et choisir quelles réalisations montrer à l’extérieur.
 
-Projet personnel de [Jonathan M.](https://github.com/john7440), développé sous le nom MySkills. Ce dépôt est une vitrine du produit ; le code de l’application reste privé.
+Ce dépôt est une vitrine du produit uniquement ; le code de l’application reste privé.
 
 ![Accueil de Refuge LMS et navigation publique](captures/01-accueil.png)
 
