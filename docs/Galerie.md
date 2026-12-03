@@ -36,4 +36,22 @@ Deux vues du même projet de démonstration : le tableau sert à suivre le trava
 
 [Pourquoi ces deux vues restent séparées](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication#un-kanban-priv%C3%A9-une-pr%C3%A9sentation-publique)
 
+## Confirmer et suivre les présences
+
+Le même atelier de démonstration vu par l’apprenant, puis par le formateur.
+
+![Confirmation d’émargement : horaire de l’atelier HTML, date limite et bouton de confirmation](../captures/10-emargement-apprenant.png)
+
+![Feuille du formateur pour le même atelier : trois apprenants, leurs présences et leurs confirmations](../captures/11-emargement-formateur.png)
+
+[Voir ce passage dans le cas de formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation#3-suivre-les-pr%C3%A9sences-pendant-la-formation)
+
+## Choisir les projets de son portfolio
+
+Un projet peut être public sans figurer dans le portfolio. Les projets privés ne sont pas sélectionnables.
+
+![Sélection des projets du portfolio : deux projets publics cochés et un projet privé non sélectionnable](../captures/12-portfolio-selection.png)
+
+[Voir la vue publique du portfolio](../captures/04-portfolio.png) · [Comprendre la sélection](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication#choisir-ses-projets-sans-changer-leur-visibilit%C3%A9)
+
 [Retour à la présentation](../README.md)
