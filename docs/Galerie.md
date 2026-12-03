@@ -54,4 +54,10 @@ Un projet peut être public sans figurer dans le portfolio. Les projets privés 
 
 [Voir la vue publique du portfolio](../captures/04-portfolio.png) · [Comprendre la sélection](https://github.com/john7440/refuge-lms-showcase/wiki/Permissions-et-publication#choisir-ses-projets-sans-changer-leur-visibilit%C3%A9)
 
+## Voir les projets et les compétences du portfolio
+
+Sous le projet à la une, le visiteur retrouve les autres réalisations retenues par Camille et ses compétences classées par domaine.
+
+![Sections publiques du portfolio de Camille : Bibliothèque de ressources et compétences classées par domaine](../captures/13-portfolio-projets-competences.png)
+
 [Retour à la présentation](../README.md)

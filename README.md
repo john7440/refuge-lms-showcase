@@ -25,6 +25,8 @@ Quand une réalisation est prête à être montrée, elle peut rejoindre un port
 
 ![Portfolio de démonstration mettant un projet à la une et affichant ses compétences](captures/04-portfolio.png)
 
+[Voir les projets et les compétences du portfolio](docs/Galerie.md#voir-les-projets-et-les-comp%C3%A9tences-du-portfolio)
+
 [Voir les autres écrans : tableau de bord, calendrier, organisation et exploration des projets](docs/Galerie.md)
 
 ## Sous le capot
