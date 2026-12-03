@@ -46,6 +46,14 @@ Le même atelier de démonstration vu par l’apprenant, puis par le formateur.
 
 [Voir ce passage dans le cas de formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation#3-suivre-les-pr%C3%A9sences-pendant-la-formation)
 
+## Échanger pendant une formation
+
+Avant l’atelier HTML, Alex annonce un changement de salle dans la conversation de la session. Camille lui répond depuis le même fil.
+
+![Conversation de la session : Alex annonce que l’atelier HTML passe en salle B12 et Camille confirme avoir vu le message](../captures/14-messagerie-session.png)
+
+[Voir ce passage dans le cas de formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation#%C3%A9changer-dans-la-conversation-de-la-session)
+
 ## Choisir les projets de son portfolio
 
 Un projet peut être public sans figurer dans le portfolio. Les projets privés ne sont pas sélectionnables.
