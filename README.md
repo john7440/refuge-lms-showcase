@@ -2,7 +2,9 @@
 
 Refuge LMS est une plateforme qui relie formation, progression et portfolio. On peut y monter un parcours personnel, suivre une formation en groupe, organiser des sessions pour un organisme et choisir quelles réalisations montrer à l’extérieur.
 
-Ce dépôt est une vitrine du produit uniquement ; le code de l’application reste privé.
+Ce dépôt présente l'application en images ; son code source reste privé.
+
+[Suivre un cas de formation](https://github.com/john7440/refuge-lms-showcase/wiki/Lancer-une-formation) · [Voir la galerie](docs/Galerie.md) · [Ouvrir le wiki GitHub](https://github.com/john7440/refuge-lms-showcase/wiki)
 
 ![Accueil de Refuge LMS et navigation publique](captures/01-accueil.png)
 
@@ -23,7 +25,7 @@ L’espace personnel permet de préparer plusieurs parcours et de savoir où on 
 
 Quand une réalisation est prête à être montrée, elle peut rejoindre un portfolio. Les projets qu’on ne souhaite pas publier restent à part.
 
-![Portfolio de démonstration mettant un projet à la une et affichant ses compétences](captures/04-portfolio.png)
+![En-tête du portfolio de démonstration avec un projet mis à la une](captures/04-portfolio.png)
 
 [Voir les projets et les compétences du portfolio](docs/Galerie.md#voir-les-projets-et-les-comp%C3%A9tences-du-portfolio)
 
