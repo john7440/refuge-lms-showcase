@@ -14,10 +14,10 @@ Ce dépôt présente l'application en images ; son code source reste privé.
 
 | Espace | Ce qu’on peut y faire |
 | --- | --- |
-| **Apprendre** | Organiser des parcours personnels, suivre ses objectifs et ses compétences, retrouver les activités d’une session et ses travaux. |
-| **Enseigner** | Concevoir des parcours versionnés, animer des sessions et planifier les activités. Suivre l’émargement, les évaluations, les retours et les livrets de suivi. |
-| **Organiser** | Gérer les membres et les équipes d’un organisme, déléguer des responsabilités sur les sessions et suivre leur activité depuis un espace dédié. |
-| **Partager** | Documenter ses projets, les relier à des compétences, publier une sélection dans un portfolio ou explorer les réalisations publiques. |
+| **Apprendre** | Organiser des parcours personnels, suivre ses objectifs et ses compétences, retrouver les activités d’une session et ses travaux |
+| **Enseigner** | Concevoir des parcours versionnés, animer des sessions et planifier les activités. Suivre l’émargement, les évaluations, les retours et les livrets de suivi |
+| **Organiser** | Gérer les membres et les équipes d’un organisme, déléguer des responsabilités sur les sessions et suivre leur activité depuis un espace dédié |
+| **Partager** | Documenter ses projets, les relier à des compétences, publier une sélection dans un portfolio ou explorer les réalisations publiques |
 
 ## Du parcours à la réalisation
 

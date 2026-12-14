@@ -1,5 +1,7 @@
 # Galerie de Refuge LMS
 
+**Français** · [English](Gallery.en.md)
+
 Les écrans ci-dessous utilisent des personnes, des projets et des indicateurs de démonstration.
 
 ## Reprendre sa journée
