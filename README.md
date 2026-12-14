@@ -1,5 +1,7 @@
 # Refuge LMS
 
+**Français** · [English](README.en.md)
+
 Refuge LMS est une plateforme qui relie formation, progression et portfolio. On peut y monter un parcours personnel, suivre une formation en groupe, organiser des sessions pour un organisme et choisir quelles réalisations montrer à l’extérieur.
 
 Ce dépôt présente l'application en images ; son code source reste privé.
